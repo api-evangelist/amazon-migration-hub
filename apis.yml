@@ -1,8 +1,7 @@
 aid: amazon-migration-hub
 name: Amazon Migration Hub
-description: AWS Migration Hub provides a single location to track the progress of application migrations
-  across multiple AWS and partner solutions, giving visibility into migration progress and enabling the
-  use of other AWS migration tools.
+description: AWS Migration Hub provides a single location to track the progress of application migrations across multiple AWS and partner solutions,
+  giving visibility into migration progress and enabling the use of other AWS migration tools.
 type: Index
 deliveryModel:
   model: saas
@@ -31,7 +30,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-migration-hub.png
 tags:
@@ -48,50 +47,46 @@ url: https://raw.githubusercontent.com/api-evangelist/amazon-migration-hub/refs/
 created: '2026-03-16'
 modified: '2026-09-16'
 specificationVersion: '0.23'
-apis:
-- aid: amazon-migration-hub:amazon-migration-hub-aws-migration-hub-api
-  name: Amazon Migration Hub AWS Migration Hub API
-  description: >-
-    The AWS Migration Hub API from Amazon Migration Hub — 17 operation(s) for aws migration hub.
-  humanURL: https://aws.amazon.com/migration-hub/
-  baseURL: http://mgh.{region}.amazonaws.com
-  tags:
-  - AWS Migration Hub
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-migration-hub-aws-migration-hub-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/migration-hub/
-  - type: GettingStarted
-    url: https://aws.amazon.com/migration-hub/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/migration-hub/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/migration-hub/faqs/
-- aid: amazon-migration-hub:amazon-migration-hub-operations-api
-  name: Amazon Migration Hub Migration Hub Operations API
-  description: >-
-    The Migration Hub Operations API from Amazon Migration Hub — 1 operation(s) for migration hub operations.
-  humanURL: https://aws.amazon.com/migration-hub/
-  baseURL: http://mgh.{region}.amazonaws.com
-  tags:
-  - Migration Hub Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-migration-hub-operations-api-openapi.yml
-- aid: amazon-migration-hub:amazon-migration-hub-source-resource-api
-  name: Amazon Migration Hub Migration Hub Source Resource API
-  description: >-
-    The Migration Hub Source Resource API from Amazon Migration Hub — 3 operation(s) for migration hub
-    source resource.
-  humanURL: https://aws.amazon.com/migration-hub/
-  baseURL: http://mgh.{region}.amazonaws.com
-  tags:
-  - Migration Hub Source Resource
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-migration-hub-source-resource-api-openapi.yml
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
 common:
+- type: Spectral
+  url: rules/amazon-migration-hub-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-migration-hub-rules.yml
+- type: Spectral
+  url: rules/amazon-migration-hub-jsonschema-spectral-rules.yml
+- type: JSONLD
+  url: json-ld/amazon-migration-hub-migration-hub-api-context.jsonld
+- type: JSONLD
+  url: json-ld/amazon-migration-hub-context.jsonld
+- type: Vocabulary
+  url: vocabulary/amazon-migration-hub-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-migration-hub-data-model.yml
+- type: CLI
+  url: cli/amazon-migration-hub-cli.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: Security
+  url: https://hackerone.com/amazonvrp
+- type: ErrorCatalog
+  url: errors/amazon-migration-hub-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-migration-hub-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-migration-hub-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-migration-hub-aws-security.txt
+- type: WellKnown
+  url: well-known/amazon-migration-hub-well-known.yml
+- type: Hosts
+  url: hosts/amazon-migration-hub-hosts.yml
+- type: Vendors
+  url: vendors/amazon-migration-hub-vendors.yml
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
 - type: Plans
   url: plans/amazon-migration-hub-plans-pricing.yml
 - type: RateLimits
@@ -129,8 +124,6 @@ common:
   url: https://aws.amazon.com/blogs/media/
 - type: GitHubOrganization
   url: https://github.com/aws
-- type: Console
-  url: https://console.aws.amazon.com/migration-hub/
 - type: Signup
   url: https://portal.aws.amazon.com/billing/signup
 - type: StatusPage
@@ -144,11 +137,9 @@ common:
 - type: Features
   data:
   - name: Centralized Migration Tracking
-    description: Track migration progress across multiple applications and migration tools from a single
-      console.
+    description: Track migration progress across multiple applications and migration tools from a single console.
   - name: Multi-Tool Integration
-    description: Integrate with AWS Database Migration Service, Server Migration Service, and partner
-      tools.
+    description: Integrate with AWS Database Migration Service, Server Migration Service, and partner tools.
   - name: Application Discovery
     description: Discover on-premises servers and dependencies to plan migrations effectively.
   - name: Migration Status Notifications
@@ -177,6 +168,354 @@ common:
     description: Track CloudFormation stack deployments as migration tasks.
 - type: Integrations
   url: https://aws.amazon.com/marketplace
+- type: UsageTerms
+  url: terms/amazon-migration-hub-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-migration-hub-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-migration-hub-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-migration-hub-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-migration-hub-ai-preferences.yml
+- type: DataLicense
+  url: data-license/amazon-migration-hub-data-license.yml
+apis:
+- aid: amazon-migration-hub:amazon-migration-hub-aws-migration-hub-api
+  name: Amazon Migration Hub AWS Migration Hub API
+  description: >-
+    The AWS Migration Hub API from Amazon Migration Hub — 17 operation(s) for aws migration hub.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - AWS Migration Hub
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-aws-migration-hub-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/migration-hub/
+  - type: GettingStarted
+    url: https://aws.amazon.com/migration-hub/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/migration-hub/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/migration-hub/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-put-resource-attributes-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-notify-migration-task-state-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-disassociate-created-artifact-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-notify-application-state-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-created-artifacts-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-disassociate-discovered-resource-request-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-operations-api
+  name: Amazon Migration Hub Migration Hub Operations API
+  description: >-
+    The Migration Hub Operations API from Amazon Migration Hub — 1 operation(s) for migration hub operations.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-migration-workflow-template-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-migration-task-updates-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-import-file-task-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-application-components-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-servers-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-template-step-response-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-source-resource-api
+  name: Amazon Migration Hub Migration Hub Source Resource API
+  description: >-
+    The Migration Hub Source Resource API from Amazon Migration Hub — 3 operation(s) for migration hub
+    source resource.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Source Resource
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-source-resource-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-source-resources-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-disassociate-source-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-associate-source-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-source-resources-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-associate-source-resource-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-disassociate-source-resource-result-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-applications-api
+  name: Amazon Migration Hub Migration Hub Applications API
+  description: >-
+    The Migration Hub Applications API from Amazon Migration Hub — 2 operation(s) for migration hub applications.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Applications
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-applications-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-application-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-application-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-application-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-application-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-applications-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-applications-response-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-environments-api
+  name: Amazon Migration Hub Migration Hub Environments API
+  description: >-
+    The Migration Hub Environments API from Amazon Migration Hub — 2 operation(s) for migration hub environments.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Environments
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-environments-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-environment-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-environment-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-environment-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-environment-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-environments-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-environments-response-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-home-region-control-api
+  name: Amazon Migration Hub Migration Hub Home Region Control API
+  description: >-
+    The Migration Hub Home Region Control API from Amazon Migration Hub — 3 operation(s) for migration
+    hub home region control.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Home Region Control
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-home-region-control-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-describe-home-region-controls-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-describe-home-region-controls-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-home-region-control-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-home-region-control-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-home-region-control-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-home-region-control-result-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-migrationworkflow-api
+  name: Amazon Migration Hub Migration Hub Migrationworkflow API
+  description: >-
+    The Migration Hub Migrationworkflow API from Amazon Migration Hub — 2 operation(s) for migration hub
+    migrationworkflow.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Migrationworkflow
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-migrationworkflow-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-migration-workflow-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-update-migration-workflow-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-migration-workflow-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-migration-workflow-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-update-migration-workflow-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-migration-workflow-response-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-routes-api
+  name: Amazon Migration Hub Migration Hub Routes API
+  description: >-
+    The Migration Hub Routes API from Amazon Migration Hub — 2 operation(s) for migration hub routes.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Routes
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-routes-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-route-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-route-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-route-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-update-route-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-update-route-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-route-response-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-services-api
+  name: Amazon Migration Hub Migration Hub Services API
+  description: >-
+    The Migration Hub Services API from Amazon Migration Hub — 2 operation(s) for migration hub services.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Services
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-services-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-service-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-service-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-service-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-service-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-service-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-services-request-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-tags-api
+  name: Amazon Migration Hub Migration Hub Tags API
+  description: >-
+    The Migration Hub Tags API from Amazon Migration Hub — 2 operation(s) for migration hub tags.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Tags
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-tags-api-openapi.yml
+  - type: JSONSchema
+    url: >-
+      json-schema/amazon-migration-hub-migrationhub-orchestrator-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: >-
+      json-schema/amazon-migration-hub-migrationhub-orchestrator-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-tags-for-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-list-tags-for-resource-request-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-template-api
+  name: Amazon Migration Hub Migration Hub Template API
+  description: >-
+    The Migration Hub Template API from Amazon Migration Hub — 2 operation(s) for migration hub template.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Template
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-template-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-template-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-update-template-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-template-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-update-template-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-template-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-template-response-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-workflowstep-api
+  name: Amazon Migration Hub Migration Hub Workflowstep API
+  description: >-
+    The Migration Hub Workflowstep API from Amazon Migration Hub — 2 operation(s) for migration hub workflowstep.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Workflowstep
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-workflowstep-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-workflow-step-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-update-workflow-step-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-workflow-step-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-workflow-step-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-create-workflow-step-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-update-workflow-step-response-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-workflowstepgroup-api
+  name: Amazon Migration Hub Migration Hub Workflowstepgroup API
+  description: >-
+    The Migration Hub Workflowstepgroup API from Amazon Migration Hub — 1 operation(s) for migration hub
+    workflowstepgroup.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Migration Hub Workflowstepgroup
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-workflowstepgroup-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-workflow-step-group-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-update-workflow-step-group-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-update-workflow-step-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-workflow-step-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-workflow-step-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-workflow-step-group-response-schema.json
+- aid: amazon-migration-hub:amazon-migration-hub-resource-policy-api
+  name: Amazon Migration Hub Resource Policy API
+  description: The Resource Policy API from Amazon Migration Hub — 2 operation(s) for resource policy.
+  humanURL: https://aws.amazon.com/migration-hub/
+  baseURL: http://mgh.{region}.amazonaws.com
+  tags:
+  - Resource Policy
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-migration-hub-resource-policy-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-put-resource-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-resource-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-resource-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-get-resource-policy-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-delete-resource-policy-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-migration-hub-put-resource-policy-response-schema.json
 integrations:
 - name: Sign in
 - name: Agent Mode
@@ -187,8 +526,10 @@ integrations:
 - name: Become a Channel Partner
 - name: Sell in AWS Marketplace
 - name: Manage Your Account
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
 x-parent: amazon-web-services
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 2
+  pass: local-v6

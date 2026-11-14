@@ -5,12 +5,24 @@ artifacts:
   agentic-access/amazon-migration-hub-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-migration-hub-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-migration-hub-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-migration-hub-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-migration-hub-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-migration-hub-x-amz-target-awsmigrationhub-associatecreatedartifact-api.opencollection.json:
     method: unknown
     evidence: no authorship recorded
@@ -113,6 +125,24 @@ artifacts:
   collections/amazon-migration-hub-x-amz-target-awsmigrationhub-putresourceattributes-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  compliance/amazon-migration-hub-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-migration-hub-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-license/amazon-migration-hub-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  data-model/amazon-migration-hub-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-migration-hub-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-migration-hub-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/migration-hub-api-application-id-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -353,13 +383,271 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-migration-hub-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/amazon-migration-hub-integration-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  json-ld/amazon-migration-hub-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
   json-ld/amazon-migration-hub-migration-hub-api-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-associate-source-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-associate-source-resource-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-application-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-application-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-environment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-environment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-home-region-control-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-home-region-control-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-migration-workflow-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-migration-workflow-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-route-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-route-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-service-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-service-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-template-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-template-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-workflow-step-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-create-workflow-step-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-application-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-environment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-home-region-control-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-home-region-control-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-migration-workflow-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-resource-policy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-resource-policy-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-route-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-service-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-service-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-template-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-template-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-workflow-step-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-workflow-step-group-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-delete-workflow-step-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-describe-home-region-controls-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-describe-home-region-controls-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-disassociate-created-artifact-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-disassociate-discovered-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-disassociate-source-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-disassociate-source-resource-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-application-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-environment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-import-file-task-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-migration-workflow-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-migration-workflow-template-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-resource-policy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-resource-policy-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-route-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-service-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-template-step-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-workflow-step-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-workflow-step-group-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-get-workflow-step-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-application-components-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-applications-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-applications-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-created-artifacts-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-environments-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-environments-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-migration-task-updates-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-servers-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-services-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-source-resources-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-source-resources-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-tags-for-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-list-tags-for-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-migrationhub-orchestrator-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-migrationhub-orchestrator-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-notify-application-state-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-notify-migration-task-state-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-put-resource-attributes-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-put-resource-policy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-put-resource-policy-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-update-migration-workflow-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-update-migration-workflow-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-update-route-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-update-route-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-update-template-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-update-template-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-update-workflow-step-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-update-workflow-step-group-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-update-workflow-step-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-migration-hub-update-workflow-step-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/migration-hub-api-application-id-schema.json:
@@ -833,7 +1121,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -902,19 +1190,66 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-migration-hub-openapi-original.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  llms/amazon-migration-hub-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-migration-hub-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-migration-hub-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
+  openapi/amazon-migration-hub-applications-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-migration-hub-aws-migration-hub-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-migration-hub-environments-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-migration-hub-home-region-control-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-migration-hub-migrationworkflow-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-migration-hub-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/amazon-migration-hub-resource-policy-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-migration-hub-routes-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-migration-hub-services-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-migration-hub-source-resource-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/amazon-migration-hub-tags-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-migration-hub-template-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-migration-hub-workflowstep-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-migration-hub-workflowstepgroup-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  packages/amazon-migration-hub-packages.yml:
+    method: unknown
+    evidence: no authorship recorded
+  patterns/amazon-migration-hub-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-migration-hub-plans-pricing.yml:
     method: generated
     evidence: declared in the artifact
@@ -969,10 +1304,16 @@ artifacts:
   postman/amazon-migration-hub-x-amz-target-awsmigrationhub-putresourceattributes-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  privacy/amazon-migration-hub-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-migration-hub-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-migration-hub-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-migration-hub-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-migration-hub-spectral-rules.yml:
@@ -991,8 +1332,43 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/migration-hub-2017-05-31.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/migration-hub/service/2017-05-31/migration-hub-2017-05-31.json
+      (sha256 a09f3b17f016, fetched 2026-11-11T21:12:57+00:00)
+  smithy/migration-hub-refactor-spaces-2021-10-26.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/migration-hub-refactor-spaces/service/2021-10-26/migration-hub-refactor-spaces-2021-10-26.json
+      (sha256 63b6dcd8f689, fetched 2026-11-11T21:12:58+00:00)
+  smithy/migrationhub-config-2019-06-30.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/migrationhub-config/service/2019-06-30/migrationhub-config-2019-06-30.json
+      (sha256 c380c187e0ee, fetched 2026-11-11T21:13:00+00:00)
+  smithy/migrationhuborchestrator-2021-08-28.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/migrationhuborchestrator/service/2021-08-28/migrationhuborchestrator-2021-08-28.json
+      (sha256 4d40bf18c618, fetched 2026-11-11T21:13:01+00:00)
+  smithy/migrationhubstrategy-2020-02-19.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/migrationhubstrategy/service/2020-02-19/migrationhubstrategy-2020-02-19.json
+      (sha256 0b166b1cab53, fetched 2026-11-11T21:13:02+00:00)
+  terms/amazon-migration-hub-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-migration-hub-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-migration-hub-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-migration-hub-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-migration-hub-aws-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-migration-hub-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-migration-hub-well-known.yml:
     method: unknown
     evidence: no authorship recorded
